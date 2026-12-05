@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "app_name": "SPT VOICEBOX",
+  "latest_version": "1.2.70",
+  "release_date": "2026-12-05",
+  "package_type": "app_patch",
+  "download_url": "https://github.com/somrotha5454-ai/spt-voicebox-updates/releases/download/v1.2.70/SPT-VOICEBOX-v1.2.70-patch.zip",
+  "size_bytes": 250567124,
+  "sha256": "6efef98a00e84bbafc9dd90173021199593f555392648f092e5c27524bde21b7",
+  "min_supported_version": "1.2.66",
+  "is_mandatory": false,
+  "changelog": [
+    "In-app auto-update system (version check, resumable download, SHA-256 verify, external updater & rollback)",
+    "Preserves all AI models, voice profiles, projects, and settings"
+  ]
+}
