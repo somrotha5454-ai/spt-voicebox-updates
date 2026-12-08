@@ -1,16 +1,19 @@
 {
   "schema": 1,
   "app_name": "SPT VOICEBOX",
-  "latest_version": "1.2.70",
-  "release_date": "2026-12-05",
+  "latest_version": "1.3.00",
+  "release_date": "2026-12-08",
   "package_type": "app_patch",
-  "download_url": "https://github.com/somrotha5454-ai/spt-voicebox-updates/releases/download/v1.2.70/SPT-VOICEBOX-v1.2.70-patch.zip",
-  "size_bytes": 250567124,
-  "sha256": "6efef98a00e84bbafc9dd90173021199593f555392648f092e5c27524bde21b7",
-  "min_supported_version": "1.2.66",
+  "download_url": "https://github.com/somrotha5454-ai/spt-voicebox-updates/releases/download/v1.3.00/SPT-VOICEBOX-v1.3.00-patch.zip",
+  "size_bytes": 250881485,
+  "sha256": "246d51102b64af5b5a11865614a78b9aedc0788815bd7d27cc6e2644ecd8f00f",
+  "min_supported_version": "1.2.67",
   "is_mandatory": false,
   "changelog": [
-    "In-app auto-update system (version check, resumable download, SHA-256 verify, external updater & rollback)",
-    "Preserves all AI models, voice profiles, projects, and settings"
+    "Smart Long-Project pipeline: 53-chunk / 1,466-word CUDA end-to-end verified (6/6 Final QC, 99.7% Whisper accuracy, -16.1 LUFS).",
+    "Voice consistency & acoustic QC gates: MFCC + f0 + return-to-anchor centroid + +/-12 dB RMS uniformity normalization.",
+    "Stratified-5 WPM pace calibration, spoken-word WPM measurement, and full number/currency/unit/hyphen normalizer.",
+    "Crash-safe chunk-level resume with SHA-256 verification and automatic VoxCPM2/engine resilience.",
+    "All Voices persistence, 1-click VoxCPM2 setup & GPU health check, and Settings Run Full Test (6/6)."
   ]
 }
