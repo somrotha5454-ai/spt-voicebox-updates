@@ -1,19 +1,15 @@
 {
   "schema": 1,
   "app_name": "SPT VOICEBOX",
-  "latest_version": "1.3.00",
-  "release_date": "2026-12-08",
+  "latest_version": "1.3.01",
+  "release_date": "2026-12-14",
   "package_type": "app_patch",
-  "download_url": "https://github.com/somrotha5454-ai/spt-voicebox-updates/releases/download/v1.3.00/SPT-VOICEBOX-v1.3.00-patch.zip",
-  "size_bytes": 250881485,
-  "sha256": "246d51102b64af5b5a11865614a78b9aedc0788815bd7d27cc6e2644ecd8f00f",
+  "download_url": "https://github.com/somrotha5454-ai/spt-voicebox-updates/releases/download/v1.3.01/SPT-VOICEBOX-v1.3.01-patch.zip",
+  "size_bytes": 250895411,
+  "sha256": "0f80def2f74b1c742d8cac4271dce873a225b248c6dba2b9bfc32c23ed165883",
   "min_supported_version": "1.2.67",
   "is_mandatory": false,
   "changelog": [
-    "Smart Long-Project pipeline: 53-chunk / 1,466-word CUDA end-to-end verified (6/6 Final QC, 99.7% Whisper accuracy, -16.1 LUFS).",
-    "Voice consistency & acoustic QC gates: MFCC + f0 + return-to-anchor centroid + +/-12 dB RMS uniformity normalization.",
-    "Stratified-5 WPM pace calibration, spoken-word WPM measurement, and full number/currency/unit/hyphen normalizer.",
-    "Crash-safe chunk-level resume with SHA-256 verification and automatic VoxCPM2/engine resilience.",
-    "All Voices persistence, 1-click VoxCPM2 setup & GPU health check, and Settings Run Full Test (6/6)."
+    "Pronunciation Dictionary for Somleng (VoxCPM2): fix hard-word pronunciation with your own respellings, Test Listen per entry, replacements shown in the status line."
   ]
 }
